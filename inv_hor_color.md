@@ -137,6 +137,10 @@ El archivo conserva las dimensiones de la imagen original y los valores de color
 
 ### Imagen procesada
 
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki-imagenes/inv_hor_color.png" width="400">
+</p>
+
 
 
 ## 7. Observaciones
