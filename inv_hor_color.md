@@ -22,7 +22,7 @@ El propósito de esta operación es obtener una imagen reflejada horizontalmente
 
 7. Agregar el padding correspondiente al finalizar cada fila.
 
-8 .Liberar la memoria dinámica utilizada.
+8. Liberar la memoria dinámica utilizada.
 
 9. Cerrar los archivos.
 
