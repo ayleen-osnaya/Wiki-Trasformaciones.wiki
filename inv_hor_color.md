@@ -172,20 +172,14 @@ A continuación, se muestran la imagen original y el resultado obtenido después
 
 ### Imagen original
 
-<img src="RUTA_DE_LA_IMAGEN_ORIGINAL" width="400">
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki-imagenes/original_hc.bmp" width="400">
+</p>
+
 
 ### Imagen procesada
 
-<img src="RUTA_DE_LA_IMAGEN_PROCESADA" width="400">
 
-## 6. Observaciones
-
-- La transformación se realiza sobre una imagen BMP a color.
-- Los canales de color se manejan por separado mediante tres arreglos: azul, verde y rojo.
-- La inversión horizontal conserva la organización de las filas y modifica el orden de los píxeles dentro de cada una.
-- La función utiliza memoria dinámica para almacenar temporalmente los valores de los píxeles.
-- El nombre y la ubicación de la imagen de salida se construyen a partir del parámetro `mask`.
-- Se utiliza un archivo de registro para documentar información de la ejecución.
-- La implementación considera una cabecera BMP de 54 bytes y requiere revisar el manejo del relleno (*padding*) de las filas para garantizar compatibilidad con imágenes de distintos anchos.
-
-**Consideración:** Para asegurar que la transformación funcione correctamente con diferentes imágenes BMP, es necesario validar la lectura de los píxeles, los límites de los arreglos y el cálculo de los índices durante la inversión.
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki-imagenes/hor_color.bmp" width="400">
+</p>
