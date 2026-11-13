@@ -130,7 +130,9 @@ El archivo conserva las dimensiones de la imagen original y los valores de color
 
 ### Imagen original
 
-
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki-imagenes/original.png" width="400">
+</p>
 
 
 ### Imagen procesada
