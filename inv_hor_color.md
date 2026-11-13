@@ -2,7 +2,9 @@
 
 ## 1. Descripción general
 
-La función `inv_hor_color` realiza una inversión horizontal de una imagen BMP a color. Esto significa que los píxeles de cada fila se reorganizan en orden inverso, generando un efecto de espejo horizontal.
+La transformación de inversión horizontal a color consiste en girar una imagen BMP sobre su eje vertical, intercambiando la posición de los píxeles de izquierda a derecha, sin modificar su información de color.
+
+El propósito de esta operación es obtener una imagen reflejada horizontalmente, conservando sus dimensiones originales y los valores RGB de cada píxel.
 
 La función permite indicar la ruta de la imagen original y el nombre con el que se guardará la imagen procesada. Además, registra información sobre el procesamiento en un archivo de texto llamado `output_log.txt`.
 
