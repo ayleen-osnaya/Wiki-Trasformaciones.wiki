@@ -144,7 +144,4 @@ El archivo conserva las dimensiones de la imagen original y los valores de color
 
 
 
-## 7. Observaciones
-
-[Describir el comportamiento de la transformación, resultados relevantes y posibles limitaciones.]
 
