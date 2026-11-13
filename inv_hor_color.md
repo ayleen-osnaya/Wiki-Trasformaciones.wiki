@@ -130,11 +130,12 @@ El archivo conserva las dimensiones de la imagen original y los valores de color
 
 ### Imagen original
 
-![Imagen original](RUTA_DE_LA_IMAGEN)
+
+
 
 ### Imagen procesada
 
-![Imagen procesada](RUTA_DE_LA_IMAGEN)
+
 
 ## 7. Observaciones
 
