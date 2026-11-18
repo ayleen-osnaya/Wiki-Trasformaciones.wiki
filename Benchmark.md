@@ -1,0 +1,1 @@
+A continuación se presenta el rendimiento de las diferentes computadoras 
