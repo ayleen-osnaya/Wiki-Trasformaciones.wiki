@@ -85,4 +85,60 @@ La ejecución de cuatro transformaciones en paralelo permitió comparar el rendi
 
 Los resultados muestran que una mayor frecuencia de reloj no garantiza un mejor tiempo de ejecución. En programas paralelos con imágenes grandes también importan el número de núcleos, la cantidad de memoria RAM, la velocidad de lectura y escritura del disco y las condiciones del sistema al momento de la prueba. El procesamiento paralelo con OpenMP permite aprovechar mejor los equipos con más núcleos y más memoria, por lo que es la opción adecuada para procesar varias imágenes de gran formato al mismo tiempo.
 
+# Comparación de métricas de rendimiento: 8 transformaciones en paralelo
+
+El objetivo , equipos utilizados e imagenes procesadas, son las mismas, lo que cambia en este benchmark en la cantidad de tranformaciones y por lo tanto resultados.
+
+## 1. Configuración de las pruebas
+
+### 1.1 Transformaciones utilizadas
+
+Las transformaciones ejecutadas durante esta prueba fueron:
+
+| Transformación | Operación | Página |
+|---|---|---|
+| inv_hor_color | Inversión horizontal a color | [inv_hor_color](inv_hor_color) |
+| inv_hor_gray | Inversión horizontal en escala de grises | [inv_hor_gray](inv_hor_gray) |
+| inv_ver_color | Inversión vertical a color | [inv_ver_color](inv_ver_color) |
+| inv_ver_gray | Inversión vertical en escala de grises | [inv_ver_gray](inv_ver_gray) |
+| blur_color | Desenfoque a color | [blur_color](blur_color) |
+| blur_gray | Desenfoque en escala de grises | [blur_gray](blur_gray) |
+| edge_x | Detección de bordes 1 | [edge_x](edge_x) |
+| edge_y | Detección de bordes 2 | [edge_y](edge_y) |
+
+
+### 2.3 Condiciones de ejecución
+
+[Describir las condiciones bajo las cuales se realizaron las pruebas, incluyendo configuración del procesamiento paralelo, número de ejecuciones y condiciones del sistema.]
+
+
+## 3. Resultados obtenidos
+
+### Tiempo de ejecución
+
+| Equipo | Tiempo total (s) | 
+|---|---:|
+| Ayleen | [26.240000] | 
+| Neto | [59.411000] | 
+| Amir| [56.478000 - 79.668000 ] | 
+
+**Gráfica de comparación:**
+
+![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/grafica.jpeg)
+
+## 5. Análisis comparativo
+
+### 5.1 Comparación general
+
+
+### 5.2 Equipo con mejor rendimiento
+
+
+
+
+## 6. Conclusiones
+
+
+
+
 
