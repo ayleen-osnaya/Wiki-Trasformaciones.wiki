@@ -131,19 +131,24 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 
 ![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/grafica_2.png)
 
-## 5. Análisis comparativo
+## 4. Análisis comparativo
 
-### 5.1 Comparación general
+### 4.1 Comparación general
 
+Los tres equipos completaron las ocho transformaciones en tiempos cercanos. El equipo de Ayleen tardó 20.76 s y el de Neto 21.80 s, una diferencia de apenas 1.04 s (alrededor de 5 %). El equipo de Amir tardó 28.42 s, aproximadamente 37 % más que el de Ayleen y 30 % más que el de Neto.
 
-### 5.2 Equipo con mejor rendimiento
+La diferencia entre Ayleen y Neto es pequeña porque ambos tienen procesadores de alto rendimiento con muchos núcleos, lo que les permite repartir bien el trabajo de las ocho transformaciones. El equipo de Amir usa un procesador i5-1235U de la serie U, diseñado para bajo consumo de energía, con menos núcleos de alto rendimiento. Por eso puede ejecutar menos hilos de forma eficiente al mismo tiempo.
 
+Esta prueba incluye transformaciones más costosas que las inversiones: el desenfoque y la detección de bordes con Sobel aplican una máscara de 3 × 3 sobre cada píxel. Eso implica varias operaciones por píxel en lugar de solo moverlo de lugar. Con más cálculo por píxel, el número de núcleos y la capacidad del procesador influyen más en el tiempo total.
 
+### 4.2 Equipo con mejor rendimiento
 
+El equipo de Ayleen obtuvo el mejor rendimiento: tuvo el menor tiempo total (20.76 s), el menor tiempo por imagen de salida (0.260 s) y la mayor cantidad de imágenes procesadas por segundo (3.85). Su procesador Intel Core i7 de la serie 14, junto con sus 32 GB de RAM DDR5, le permitió manejar las ocho transformaciones en paralelo con la menor espera.
 
-## 6. Conclusiones
+El equipo de Neto quedó muy cerca, con 3.67 imágenes por segundo, por lo que ambos equipos tienen un rendimiento prácticamente equivalente para esta carga de trabajo. El equipo de Amir fue el más lento, como se esperaba por tratarse de un procesador de bajo consumo.
 
+## 5. Conclusiones
 
+La ejecución de ocho transformaciones en paralelo mostró que los equipos con procesadores de alto rendimiento (Ayleen y Neto) obtienen tiempos muy similares. El equipo de bajo consumo (Amir) tarda alrededor de un tercio más.
 
-
-
+Las transformaciones basadas en convolución, como el desenfoque y Sobel, requieren más operaciones por píxel que las inversiones. Por eso, en esta prueba el número de núcleos y la capacidad de cómputo del procesador fueron los factores más importantes. El uso de OpenMP permitió repartir las ocho transformaciones entre los hilos disponibles, de modo que los equipos con más núcleos aprovecharon mejor el paralelismo.
