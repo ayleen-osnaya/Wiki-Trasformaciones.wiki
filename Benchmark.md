@@ -14,7 +14,7 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 
 | Transformación | Operación | Página |
 |---|---|---|
-| inv_hor_color | Inversión horizontal a color | [inv_hor_color](inv_hor_color) |
+| inv_hor_color | Inversión horizontal a color | [inv_hor_color](4.-inv_hor_color) |
 | inv_hor_bn | Inversión horizontal en escala de grises | [inv_hor_bn](inv_hor_bn) |
 | inv_ver_color | Inversión vertical a color | [inv_ver_color](inv_ver_color) |
 | inv_ver_bn | Inversión vertical en escala de grises | [inv_ver_bn](inv_ver_bn) |
