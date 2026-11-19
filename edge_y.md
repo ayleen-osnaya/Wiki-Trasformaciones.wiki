@@ -71,11 +71,19 @@ La función genera un archivo BMP llamado `imagen_edge_y.bmp`, que contiene la i
 
 ## 5. Resultados visuales
 
-**Imagen original**
 
-<img src="RUTA_DE_LA_IMAGEN_ORIGINAL" width="400">
+### Imagen original
 
-**Imagen procesada con Sobel Y**
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/original_edge_y.bmp" width="400">
+</p>
 
-<img src="RUTA_DE_LA_IMAGEN_PROCESADA" width="400">
+
+### Imagen procesada
+
+
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/edge_y.bmp" width="400">
+</p>
+
 
