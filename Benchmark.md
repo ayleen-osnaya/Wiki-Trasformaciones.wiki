@@ -151,4 +151,4 @@ El equipo de Neto quedó muy cerca, con 3.67 imágenes por segundo, por lo que a
 
 La ejecución de ocho transformaciones en paralelo mostró que los equipos con procesadores de alto rendimiento (Ayleen y Neto) obtienen tiempos muy similares. El equipo de bajo consumo (Amir) tarda alrededor de un tercio más.
 
-Las transformaciones basadas en convolución, como el desenfoque y Sobel, requieren más operaciones por píxel que las inversiones. Por eso, en esta prueba el número de núcleos y la capacidad de cómputo del procesador fueron los factores más importantes. El uso de OpenMP permitió repartir las ocho transformaciones entre los hilos disponibles, de modo que los equipos con más núcleos aprovecharon mejor el paralelismo.
+Las transformaciones basadas en convolución, como el desenfoque y Sobel, requieren más operaciones por píxel que las inversiones. Por eso, en esta prueba el número de núcleos y la capacidad de cómputo del procesador fueron los factores más importantes.
