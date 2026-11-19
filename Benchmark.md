@@ -15,9 +15,10 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 | Transformación | Operación | Página |
 |---|---|---|
 | inv_hor_color | Inversión horizontal a color | [inv_hor_color](4.-inv_hor_color) |
-| inv_hor_bn | Inversión horizontal en escala de grises | [inv_hor_bn](inv_hor_bn) |
-| inv_ver_color | Inversión vertical a color | [inv_ver_color](inv_ver_color) |
-| inv_ver_bn | Inversión vertical en escala de grises | [inv_ver_bn](inv_ver_bn) |
+| inv_hor_gray | Inversión horizontal en escala de grises | [inv_hor_gray](4.1-inv_hor_gray) |
+| inv_ver_color | Inversión vertical a color | [inv_ver_color](5.-inv_ver_color) |
+| inv_ver_gray | Inversión vertical en escala de grises | [inv_ver_gray](5.1-inv_ver_gray) |
+
 
 ### 2.2 Conjunto de imágenes
 
@@ -106,14 +107,14 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 
 | Transformación | Operación | Página |
 |---|---|---|
-| inv_hor_color | Inversión horizontal a color | [inv_hor_color](inv_hor_color) |
-| inv_hor_gray | Inversión horizontal en escala de grises | [inv_hor_gray](inv_hor_gray) |
-| inv_ver_color | Inversión vertical a color | [inv_ver_color](inv_ver_color) |
-| inv_ver_gray | Inversión vertical en escala de grises | [inv_ver_gray](inv_ver_gray) |
-| blur_color | Desenfoque a color | [blur_color](blur_color) |
-| blur_gray | Desenfoque en escala de grises | [blur_gray](blur_gray) |
-| edge_x | Detección de bordes 1 | [edge_x](edge_x) |
-| edge_y | Detección de bordes 2 | [edge_y](edge_y) |
+| inv_hor_color | Inversión horizontal a color | [inv_hor_color](4.-inv_hor_color) |
+| inv_hor_gray | Inversión horizontal en escala de grises | [inv_hor_gray](4.1-inv_hor_gray) |
+| inv_ver_color | Inversión vertical a color | [inv_ver_color](5.-inv_ver_color) |
+| inv_ver_gray | Inversión vertical en escala de grises | [inv_ver_gray](5.1-inv_ver_gray) |
+| blur_color | Desenfoque a color | [blur_color](6.-blur_color) |
+| blur_gray | Desenfoque en escala de grises | [blur_gray](6.1-blur_gray) |
+| edge_x | Detección de bordes mediante Sobel X | [edge_x](7.-edge_x) |
+| edge_y | Detección de bordes mediante Sobel Y | [edge_y](8.-edge_y) |
 
 
 ## 3. Resultados obtenidos
