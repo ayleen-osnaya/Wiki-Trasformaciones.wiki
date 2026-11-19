@@ -12,16 +12,16 @@ Se busca analizar el comportamiento de cada implementación mediante diferentes 
 
 Las transformaciones ejecutadas durante esta prueba fueron:
 
-| No. | Transformación | Descripción |
+| Transformación | Operación | Página |
 |---|---|---|
-| 1 | [Nombre] | [Descripción] |
-| 2 | [Nombre] | [Descripción] |
-| 3 | [Nombre] | [Descripción] |
-| 4 | [Nombre] | [Descripción] |
+| inv_hor_color | Inversión horizontal a color | [inv_hor_color](inv_hor_color) |
+| inv_hor_bn | Inversión horizontal en escala de grises | [inv_hor_bn](inv_hor_bn) |
+| inv_ver_color | Inversión vertical a color | [inv_ver_color](inv_ver_color) |
+| inv_ver_bn | Inversión vertical en escala de grises | [inv_ver_bn](inv_ver_bn) |
 
 ### 2.2 Conjunto de imágenes
 
-Para realizar las pruebas se utilizaron diez imágenes de gran formato, con dimensiones superiores a 4000 × 4000 píxeles.
+Para realizar las pruebas se utilizaron diez imágenes de gran formato, con dimensiones superiores a 2000 × 2000 píxeles.
 
 | Imagen | Resolución (px) | Tamaño (MB) |
 |---|---|---|
