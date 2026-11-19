@@ -123,7 +123,7 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 | Equipo | Tiempo total (s) | 
 |---|---:|
 | Ayleen | 20.7600 | 
-| Neto | 0 | 
+| Neto | 21.800 | 
 | Amir| 0 | 
 
 **Gráfica de comparación:**
