@@ -22,7 +22,7 @@ A través de las actividades del repositorio se documentarán los procedimientos
 
 
 ## Integrantes del equipo
-|** No. ** | **Nombre** |
+| ** No. ** | **Nombre** |
 |---|---|
 | 1 | Ayleen Osnaya Ortega |
 | 2 | Santiago Amir Rodríguez González |
