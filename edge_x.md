@@ -134,14 +134,14 @@ extern void edge_x(char nombre_imagen[80]) {
 
 La función utiliza la siguiente matriz de convolución:
 
-\[
+$$
 G_x =
 \begin{bmatrix}
--1 & 0 & 1\\
--2 & 0 & 2\\
+-1 & 0 & 1 \\
+-2 & 0 & 2 \\
 -1 & 0 & 1
 \end{bmatrix}
-\]
+$$
 
 Esta máscara calcula la variación de intensidad en dirección horizontal. Los cambios detectados permiten resaltar principalmente los bordes verticales de la imagen.
 
