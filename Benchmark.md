@@ -25,16 +25,16 @@ Para realizar las pruebas se utilizaron diez imágenes de gran formato, con dime
 
 | Imagen | Resolución (px) | Tamaño (MB) |
 |---|---|---|
-| Imagen 1 | [Ancho × Alto] | [Tamaño] |
-| Imagen 2 | [Ancho × Alto] | [Tamaño] |
-| Imagen 3 | [Ancho × Alto] | [Tamaño] |
-| Imagen 4 | [Ancho × Alto] | [Tamaño] |
-| Imagen 5 | [Ancho × Alto] | [Tamaño] |
-| Imagen 6 | [Ancho × Alto] | [Tamaño] |
-| Imagen 7 | [Ancho × Alto] | [Tamaño] |
-| Imagen 8 | [Ancho × Alto] | [Tamaño] |
-| Imagen 9 | [Ancho × Alto] | [Tamaño] |
-| Imagen 10 | [Ancho × Alto] | [Tamaño] |
+| Imagen 1 | [2048 x 2048] | [12] |
+| Imagen 2 | [2048 x 2048] | [12] |
+| Imagen 3 | [2048 x 2048] | [12] |
+| Imagen 4 | [2048 x 2048] | [12] |
+| Imagen 5 | [2048 x 2048] | [12] |
+| Imagen 6 | [2048 x 2048] | [12] |
+| Imagen 7 | [2048 x 2048] | [12] |
+| Imagen 8 | [2048 x 2048] | [12] |
+| Imagen 9 | [2048 x 2048] | [12] |
+| Imagen 10 | [2048 x 2048] | [12] |
 
 ### 2.3 Condiciones de ejecución
 
@@ -42,92 +42,47 @@ Para realizar las pruebas se utilizaron diez imágenes de gran formato, con dime
 
 ## 3. Características de los equipos
 
-| Característica | Equipo 1 | Equipo 2 | Equipo 3 |
-|---|---|---|---|
-| Procesador | [ ] | [ ] | [ ] |
-| Núcleos / Hilos | [ ] | [ ] | [ ] |
-| Memoria RAM | [ ] | [ ] | [ ] |
-| Sistema operativo | [ ] | [ ] | [ ] |
-| Lenguaje utilizado | [ ] | [ ] | [ ] |
-| Bibliotecas | [ ] | [ ] | [ ] |
+|                     | Ayleen                        | Neto                         | Amir                                                |
+|---------------------|-------------------------------|------------------------------|-----------------------------------------------------|
+| Procesador          | Intel(R) Core(TM) i7-14650    | AMD Ryzen 9 8940HX           | 12th Gen Intel(R) Core(TM) i5-1235U                 |
+| Frecuencia de reloj | 2.20 GHz                      | 4.66 GHz (2.40 GHz mín)      | 4400 MHz máxima, 400 MHz mínima                     |
+| Memoria RAM         | 32 GB DDR5                    | 16 GB DDR5                   | 20172536 kB (aproximadamente 19.2 GB)               |
+| Sistema Operativo   | Windows 11 Pro                | Windows 11                   | Ubuntu 24.04.4 LTS (Kernel Linux 7.0.0-31-generic)  |
 
-## 4. Métricas de rendimiento
 
-Se consideran las siguientes métricas para evaluar el comportamiento de cada equipo:
+## 4. Resultados obtenidos
 
-| Métrica | Descripción | Unidad |
-|---|---|---|
-| Tiempo total | Tiempo requerido para completar el procesamiento de las diez imágenes. | segundos |
-| Tiempo promedio | Tiempo promedio de procesamiento por imagen. | segundos |
-| Uso de CPU | Porcentaje de utilización del procesador durante la ejecución. | % |
-| Uso de RAM | Cantidad de memoria utilizada durante el procesamiento. | MB |
-| Throughput | Cantidad de imágenes procesadas por unidad de tiempo. | imágenes/s |
+### Tiempo de ejecución
 
-## 5. Resultados obtenidos
-
-### 5.1 Tiempo de ejecución
-
-| Equipo | Tiempo total (s) | Tiempo promedio (s) |
-|---|---:|---:|
-| Equipo 1 | [ ] | [ ] |
-| Equipo 2 | [ ] | [ ] |
-| Equipo 3 | [ ] | [ ] |
+| Equipo | Tiempo total (s) | 
+|---|---:|
+| Ayleen | [26.240000] | 
+| Neto | [59.411000] | 
+| Amir| [56.478000 - 79.668000 ] | 
 
 **Gráfica de comparación:**
 
-![Comparación de tiempos de ejecución](RUTA_DE_LA_IMAGEN)
+![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/grafica.jpeg)
 
-### 5.2 Uso del procesador (CPU)
+## 5. Análisis comparativo
 
-| Equipo | Uso promedio (%) | Uso máximo (%) |
-|---|---:|---:|
-| Equipo 1 | [ ] | [ ] |
-| Equipo 2 | [ ] | [ ] |
-| Equipo 3 | [ ] | [ ] |
+### 5.1 Comparación general
 
-**Gráfica de comparación:**
+El equipo de Ayleen terminó las cuatro transformaciones en 26.24 s, mientras que el de Neto tardó 59.41 s. Esto quiere decir que el equipo de Ayleen fue aproximadamente 2.26 veces más rápido, a pesar de que el procesador de Neto reporta una frecuencia de reloj más alta (4.66 GHz contra 2.20 GHz).
 
-![Comparación de uso de CPU](RUTA_DE_LA_IMAGEN)
+Esto muestra que la frecuencia de reloj por sí sola no determina el rendimiento. En un programa paralelo también influyen el número de núcleos e hilos disponibles, la memoria, la velocidad del disco (ya que se leen y escriben 10 imágenes de 12 MB) y el modo de energía del equipo durante la prueba. Además, la frecuencia reportada para el equipo de Ayleen es la frecuencia base, mientras que la de Neto es la máxima, por lo que no son directamente comparables.
 
-### 5.3 Consumo de memoria RAM
+El equipo de Amir, su procesador i5-1235U es de bajo consumo (serie U) y tiene menos núcleos que los otros dos, por lo que se esperaría el mayor tiempo de ejecución.
 
-| Equipo | RAM promedio (MB) | RAM máxima (MB) |
-|---|---:|---:|
-| Equipo 1 | [ ] | [ ] |
-| Equipo 2 | [ ] | [ ] |
-| Equipo 3 | [ ] | [ ] |
+### 5.2 Equipo con mejor rendimiento
 
-**Gráfica de comparación:**
+El equipo de Ayleen obtuvo el mejor rendimiento: tuvo el menor tiempo total (26.24 s), el menor tiempo por imagen de salida (0.656 s) y la mayor cantidad de imágenes procesadas por segundo. Estos resultados se pueden atribuir a su procesador de la serie 14 de Intel, con varios núcleos de alto rendimiento, y a sus 32 GB de RAM DDR5, el doble que el equipo de Neto, lo que permite mantener en memoria varias imágenes al mismo tiempo mientras se ejecutan las cuatro transformaciones.
 
-![Comparación de uso de RAM](RUTA_DE_LA_IMAGEN)
 
-### 5.4 Throughput
+## 6. Conclusiones
 
-| Equipo | Imágenes procesadas | Tiempo total (s) | Throughput (imágenes/s) |
-|---|---:|---:|---:|
-| Equipo 1 | 10 | [ ] | [ ] |
-| Equipo 2 | 10 | [ ] | [ ] |
-| Equipo 3 | 10 | [ ] | [ ] |
+La ejecución de cuatro transformaciones en paralelo permitió comparar el rendimiento de tres equipos con características distintas. 
 
-**Gráfica de comparación:**
+Los resultados muestran que una mayor frecuencia de reloj no garantiza un mejor tiempo de ejecución. En programas paralelos con imágenes grandes también importan el número de núcleos, la cantidad de memoria RAM, la velocidad de lectura y escritura del disco y las condiciones del sistema al momento de la prueba. El procesamiento paralelo con OpenMP permite aprovechar mejor los equipos con más núcleos y más memoria, por lo que es la opción adecuada para procesar varias imágenes de gran formato al mismo tiempo.
 
-![Comparación de throughput](RUTA_DE_LA_IMAGEN)
-
-## 6. Análisis comparativo
-
-### 6.1 Comparación general
-
-[Analizar los resultados obtenidos por los tres equipos y explicar las diferencias de rendimiento.]
-
-### 6.2 Equipo con mejor rendimiento
-
-[Indicar qué equipo obtuvo los mejores resultados y justificarlo mediante las métricas.]
-
-### 6.3 Comportamiento del procesamiento paralelo
-
-[Describir cómo se comportó la ejecución simultánea de las cuatro transformaciones y qué efectos tuvo sobre los recursos del sistema.]
-
-## 7. Conclusiones
-
-[Redactar las conclusiones correspondientes a la ejecución de cuatro transformaciones en paralelo.]
 
