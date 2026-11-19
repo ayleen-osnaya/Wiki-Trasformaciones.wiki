@@ -60,7 +60,7 @@ Para realizar las pruebas se utilizaron diez imágenes de gran formato, con dime
 
 **Gráfica de comparación:**
 
-![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/grafica.jpeg)
+![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/grafica.jpeg)
 
 ## 5. Análisis comparativo
 
