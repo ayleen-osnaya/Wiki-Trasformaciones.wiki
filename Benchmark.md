@@ -125,11 +125,11 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 |---|---:|
 | Ayleen | 20.7600 | 
 | Neto | 21.800 | 
-| Amir| 0 | 
+| Amir| 28.4200 | 
 
 **Gráfica de comparación:**
 
-![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/grafica.jpeg)
+![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/grafica2.jpeg)
 
 ## 5. Análisis comparativo
 
