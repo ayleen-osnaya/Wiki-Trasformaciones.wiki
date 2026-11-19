@@ -2,7 +2,7 @@
 
 ## 1. Descripción general
 
-La función `desenfoque` aplica un efecto de desenfoque (*blur*) a una imagen BMP mediante un filtro de promedio. Este procedimiento suaviza la imagen al sustituir el valor de cada píxel por el promedio de los valores de los píxeles vecinos.
+La función `blur_color` aplica un efecto de desenfoque (*blur*) a una imagen BMP mediante un filtro de promedio. Este procedimiento suaviza la imagen al sustituir el valor de cada píxel por el promedio de los valores de los píxeles vecinos.
 
 La transformación se realiza en dos etapas: primero se aplica un promedio horizontal y posteriormente uno vertical. Este procedimiento permite obtener un desenfoque separable, reduciendo la cantidad de operaciones necesarias en comparación con aplicar un filtro bidimensional directamente.
 
