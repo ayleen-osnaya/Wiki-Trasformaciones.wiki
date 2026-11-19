@@ -83,6 +83,17 @@ La ejecución de cuatro transformaciones en paralelo permitió comparar el rendi
 
 Los resultados muestran que una mayor frecuencia de reloj no garantiza un mejor tiempo de ejecución. En programas paralelos con imágenes grandes también importan el número de núcleos, la cantidad de memoria RAM, la velocidad de lectura y escritura del disco y las condiciones del sistema al momento de la prueba. El procesamiento paralelo con OpenMP permite aprovechar mejor los equipos con más núcleos y más memoria, por lo que es la opción adecuada para procesar varias imágenes de gran formato al mismo tiempo.
 
+
+
+
+
+
+
+
+
+
+
+
 # Comparación de métricas de rendimiento: 8 transformaciones en paralelo
 
 El objetivo , equipos utilizados e imagenes procesadas, son las mismas, lo que cambia en este benchmark en la cantidad de tranformaciones y por lo tanto resultados.
@@ -105,18 +116,15 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 | edge_y | Detección de bordes 2 | [edge_y](edge_y) |
 
 
-
-
-
 ## 3. Resultados obtenidos
 
 ### Tiempo de ejecución
 
 | Equipo | Tiempo total (s) | 
 |---|---:|
-| Ayleen | [26.240000] | 
-| Neto | [59.411000] | 
-| Amir| [56.478000 - 79.668000 ] | 
+| Ayleen | 20.7600 | 
+| Neto | 0 | 
+| Amir| 0 | 
 
 **Gráfica de comparación:**
 
