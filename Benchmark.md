@@ -36,9 +36,7 @@ Para realizar las pruebas se utilizaron diez imágenes de gran formato, con dime
 | Imagen 9 | [2048 x 2048] | [12] |
 | Imagen 10 | [2048 x 2048] | [12] |
 
-### 2.3 Condiciones de ejecución
 
-[Describir las condiciones bajo las cuales se realizaron las pruebas, incluyendo configuración del procesamiento paralelo, número de ejecuciones y condiciones del sistema.]
 
 ## 3. Características de los equipos
 
@@ -107,9 +105,7 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 | edge_y | Detección de bordes 2 | [edge_y](edge_y) |
 
 
-### 2.3 Condiciones de ejecución
 
-[Describir las condiciones bajo las cuales se realizaron las pruebas, incluyendo configuración del procesamiento paralelo, número de ejecuciones y condiciones del sistema.]
 
 
 ## 3. Resultados obtenidos
