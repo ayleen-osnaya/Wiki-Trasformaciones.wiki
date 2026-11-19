@@ -80,10 +80,17 @@ La función genera los siguientes archivos:
 
 ## 5. Resultados visuales
 
+
 ### Imagen original
 
-<img src="RUTA_DE_LA_IMAGEN_ORIGINAL" width="400">
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/original_blur.bmp" width="400">
+</p>
+
 
 ### Imagen procesada
 
-<img src="RUTA_DE_LA_IMAGEN_PROCESADA" width="400">
+
+<p align="center">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/blur.bmp" width="400">
+</p>
