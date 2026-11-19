@@ -129,7 +129,7 @@ Las transformaciones ejecutadas durante esta prueba fueron:
 
 **Gráfica de comparación:**
 
-![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/grafica2.jpeg)
+![Comparación de tiempos de ejecución](https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/grafica_2.png)
 
 ## 5. Análisis comparativo
 
