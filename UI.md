@@ -184,12 +184,6 @@ https://github.com/user-attachments/assets/feeec810-abe7-4b09-8d36-d5fdea932d89
 ## 9. Código
 
 ```c
-#!/usr/bin/env python3
-"""Interfaz (PySide6) para transformadas.c. No modifica el codigo en C.
-
-Copia las imagenes elegidas a imagenes/Imagen1..N.bmp, ejecuta transformadas
-(lo compila si falta) y muestra resultados/ImagenK/. Al final restaura imagenes/.
-"""
 import os
 import shutil
 import struct
