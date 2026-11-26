@@ -63,6 +63,8 @@ Las transformaciones disponibles son:
 | ihc | Inversión horizontal a color |
 | bg | Desenfoque en escala de grises |
 | bc | Desenfoque a color |
+| ex | Bordes en X |
+| ey | Bordes en Y |
 
 También se incluye una opción para seleccionar todas las transformaciones simultáneamente.
 
