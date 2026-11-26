@@ -174,7 +174,7 @@ Una vez finalizado el proceso, Python consulta la carpeta de resultados y carga 
 
 ## 8. Evidencias de funcionamiento
 
-
+https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/video_demostrativo.mp4
 
 ## 9. Código
 
