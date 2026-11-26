@@ -21,7 +21,7 @@ La ventana principal se encuentra organizada en dos secciones principales:
 ### 2.1 Vista general
 
 <p align="center">
-  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/interfaz.png" width="400">
+  <img src="https://github.com/ayleen-osnaya/Wiki-Trasformaciones/blob/main/wiki_imagenes/interfaz1.png" width="400">
 </p>
 
 
